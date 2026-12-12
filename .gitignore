@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Generated HTML reports (sample reports under samples/ are kept)
+/report-*.html
+
+
+
+
+
+
+
+
